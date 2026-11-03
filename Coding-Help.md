@@ -1,14 +1,14 @@
-_**General**_
+**General**
 
 [Programming basics](https://inattentionalcoffee.wordpress.com/2017/01/13/program-better-for-fun-and-for-profit/)
 
 
-_**Bash**_
+**Bash**
 
 [Bash 4 beginners](https://www.youtube.com/watch?v=oxuRxtrO2Ag)
 
 
-_**Python**_
+**Python**
 
 [Python 4 beginners](https://www.python.org/about/gettingstarted/)
 
